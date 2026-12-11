@@ -11,6 +11,9 @@
     Without either, files are copied instead and a warning is shown. Copies don't carry edits back
     to the repo, so run with -Pull after changing settings on Windows, then commit.
 
+    Links are made with cmd's mklink: Windows PowerShell 5.1's New-Item ignores Developer Mode and
+    always demands admin rights.
+
 .PARAMETER Pull
     Copy the files in place back into the repo instead of installing them. Use this when the
     installed files are copies rather than links.
@@ -63,11 +66,13 @@ function Set-DotfileLink {
         }
     }
 
-    try {
-        New-Item -ItemType SymbolicLink -Path $Target -Target $Source | Out-Null
+    # mklink honours Developer Mode; New-Item -ItemType SymbolicLink in PowerShell 5.1 does not.
+    $output = cmd /c mklink "`"$Target`"" "`"$Source`"" 2>&1
+    if ($LASTEXITCODE -eq 0) {
         Write-Host "linked $Target"
     }
-    catch {
+    else {
+        Write-Verbose "mklink failed: $output"
         Copy-Item $Source $Target
         Write-Warning "copied $Target (could not create a link: enable Developer Mode and re-run, or use -Pull after edits)"
     }

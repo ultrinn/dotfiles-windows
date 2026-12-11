@@ -15,7 +15,8 @@ Not in this repo:
 
 ## Restore on a new machine
 
-1. Turn on Developer Mode (Settings > System > For developers) so the script can create links.
+1. Turn on Developer Mode (Settings > System > For developers) so the script can create links without
+   admin rights. (It uses `mklink`, since Windows PowerShell 5.1's `New-Item` ignores Developer Mode.)
 2. Clone and run:
 
 ```powershell
@@ -28,7 +29,7 @@ powershell -ExecutionPolicy Bypass -File $env:USERPROFILE\source\repos\dotfiles-
 If the install made links, changes (including ones made in the Windows Terminal settings UI) show up in
 `git status` here; commit and push them.
 
-If it made copies (no Developer Mode or admin rights, as on managed PCs), pull your changes back first:
+If it made copies (Developer Mode off and no admin rights), pull your changes back first:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -Pull
