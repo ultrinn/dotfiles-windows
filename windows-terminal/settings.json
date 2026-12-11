@@ -5,8 +5,7 @@
     "copyFormatting": "none",
     "copyOnSelect": true,
     "defaultProfile": "{410280ef-8cdc-5dc6-b6bd-cc776eb50d22}",
-    "keybindings": 
-    [
+    "keybindings": [
         {
             "id": "Terminal.CopyToClipboard",
             "keys": "ctrl+c"
@@ -32,17 +31,16 @@
             "keys": "ctrl+shift+t"
         }
     ],
-    "newTabMenu": 
-    [
+    "newTabMenu": [
         {
             "type": "remainingProfiles"
         }
     ],
-    "profiles": 
-    {
-        "defaults": {},
-        "list": 
-        [
+    "profiles": {
+        "defaults": {
+            "colorScheme": "Catppuccin Mocha"
+        },
+        "list": [
             {
                 "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
                 "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
@@ -65,8 +63,7 @@
             {
                 "bellStyle": "window",
                 "suppressApplicationTitle": false,
-                "font": 
-                {
+                "font": {
                     "face": "SauceCodePro Nerd Font Propo"
                 },
                 "guid": "{410280ef-8cdc-5dc6-b6bd-cc776eb50d22}",
@@ -106,6 +103,30 @@
             }
         ]
     },
-    "schemes": [],
+    "schemes": [
+        {
+            "name": "Catppuccin Mocha",
+            "background": "#1E1E2E",
+            "foreground": "#CDD6F4",
+            "cursorColor": "#F5E0DC",
+            "selectionBackground": "#585B70",
+            "black": "#45475A",
+            "red": "#F38BA8",
+            "green": "#A6E3A1",
+            "yellow": "#F9E2AF",
+            "blue": "#89B4FA",
+            "purple": "#F5C2E7",
+            "cyan": "#94E2D5",
+            "white": "#BAC2DE",
+            "brightBlack": "#585B70",
+            "brightRed": "#F38BA8",
+            "brightGreen": "#A6E3A1",
+            "brightYellow": "#F9E2AF",
+            "brightBlue": "#89B4FA",
+            "brightPurple": "#F5C2E7",
+            "brightCyan": "#94E2D5",
+            "brightWhite": "#A6ADC8"
+        }
+    ],
     "themes": []
 }
