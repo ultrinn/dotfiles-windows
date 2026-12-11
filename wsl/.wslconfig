@@ -1,0 +1,6 @@
+# WSL2 global settings (applies to all distros). Restart with `wsl --shutdown` after editing.
+# Reference: https://learn.microsoft.com/windows/wsl/wsl-config
+
+[experimental]
+# Return unused WSL memory (page cache) to Windows gradually instead of holding it
+autoMemoryReclaim=gradual

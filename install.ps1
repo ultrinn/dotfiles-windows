@@ -33,6 +33,7 @@ $repo = $PSScriptRoot
 $links = [ordered]@{
     'git\.gitconfig'                 = Join-Path $env:USERPROFILE '.gitconfig'
     'windows-terminal\settings.json' = Join-Path $env:LOCALAPPDATA 'Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json'
+    'wsl\.wslconfig'                 = Join-Path $env:USERPROFILE '.wslconfig'
 }
 
 function Set-DotfileLink {

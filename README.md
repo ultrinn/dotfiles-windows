@@ -7,6 +7,7 @@ Windows-side settings. WSL dotfiles live in `ultrinn/dotfiles` (yadm) and Claude
 |---|---|---|
 | `git/.gitconfig` | Git identity, SSMS diff/merge tool | `%USERPROFILE%\.gitconfig` |
 | `windows-terminal/settings.json` | Windows Terminal profiles, theme, keybindings | `%LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json` |
+| `wsl/.wslconfig` | WSL2 global settings (memory reclaim); run `wsl --shutdown` after changes | `%USERPROFILE%\.wslconfig` |
 
 Not in this repo:
 - **VS Code**: use its built-in Settings Sync (Accounts menu > Backup and Sync Settings), which also restores extensions.
